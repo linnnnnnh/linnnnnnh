@@ -1,4 +1,4 @@
-## Hi, I'm Lin 👋
+## Hi, I'm Lin
 
 **I help legal professionals integrate AI and improve its reliability.**
 
