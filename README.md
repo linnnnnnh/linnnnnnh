@@ -16,7 +16,7 @@ I put data confidentiality, reliable outputs and human oversight of professional
 ### Current projects
 
 <!-- Add each project once it is public, with one line on the problem it solves -->
-- [`project-name`](https://github.com/linnnnnnh/project-name): one line on the problem it solves
+<!--- [`project-name`](https://github.com/linnnnnnh/project-name): one line on the problem it solves-->
 
 ### Background
 
@@ -25,9 +25,13 @@ I put data confidentiality, reliable outputs and human oversight of professional
 
 ### Tech
 
-<!-- To fill in: the languages and tools you actually use -->
+- Languages: TypeScript, JavaScript, Solidity, GraphQL, Python
+- Web: React, Next.js
+- Testing: Vitest
+- Blockchain: Foundry, Hardhat, The Graph, EVM chains, XRP Ledger
+- AI: Claude, ChatGPT, Codex, Mistral API, Copilot Studio
 
-### Currently learning
+### AI competences 
 
 - AWS Certified AI Practitioner (AIF-C01), in progress
 - RAG, MCP, Copilot Studio
