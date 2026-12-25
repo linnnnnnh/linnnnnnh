@@ -20,8 +20,8 @@ I put data confidentiality, reliable outputs and human oversight of professional
 
 ### Background
 
-- **Smart contract developer, Byzantine Finance (3 years)**: smart contract development, technical documentation, integration work with partners' technical teams. I used AI tools daily (Codex, Claude, ChatGPT) to write code, test it, and automate the app's tests for every new feature.
-- **Intellectual property firm, Paris (6 years)**: trademark and copyright work.
+- **Smart contract and full-stack developer, Byzantine Finance (3 years)**: smart contract development, technical documentation, integration work with partners' technical teams. I used AI tools daily (Codex, Claude, ChatGPT) to write code, test it, and automate the app's tests for every new feature.
+- **Intellectual property firm, Paris (6 years)**: trademark and copyright work in the EU and in France.
 
 ### Tech
 
