@@ -1,16 +1,37 @@
-## Hi there 👋
+## Hi, I'm Lin 👋
 
-<!--
-**linnnnnnh/linnnnnnh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**I help legal professionals integrate AI and improve its reliability.**
 
-Here are some ideas to get you started:
+With a law degree and six years at an intellectual property firm in Paris, followed by three years in software and blockchain development, I bring both fields together to build AI tools for law firms and IP firms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I build
+
+- **Assistants that use a firm's internal knowledge and documents**, and cite their sources (RAG)
+- **Custom AI agents and automated workflows**, where AI drafts and a human validates
+- **Integrations with the tools firms already use**: Microsoft 365, Copilot, ChatGPT and Claude
+- **Reliability checks for AI outputs**: test cases, expected answers, error tracking
+
+I put data confidentiality, reliable outputs and human oversight of professional decisions first.
+
+### Current projects
+
+<!-- Add each project once it is public, with one line on the problem it solves -->
+- [`project-name`](https://github.com/linnnnnnh/project-name): one line on the problem it solves
+
+### Background
+
+- **Smart contract developer, Byzantine Finance (3 years)**: smart contract development, technical documentation, integration work with partners' technical teams. I used AI tools daily (Codex, Claude, ChatGPT) to write code, test it, and automate the app's tests for every new feature.
+- **Intellectual property firm, Paris (6 years)**: trademark and copyright work.
+
+### Tech
+
+<!-- To fill in: the languages and tools you actually use -->
+
+### Currently learning
+
+- AWS Certified AI Practitioner (AIF-C01), in progress
+- RAG, MCP, Copilot Studio
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/linnn-huang/)
